@@ -144,9 +144,6 @@ Works on all modern browsers:
 - The design is SEO-friendly with semantic HTML
 - Your profile picture is displayed as a circular image in the hero section
 
-## License
-
-Feel free to use and modify this portfolio template as needed!
 
 ---
 
